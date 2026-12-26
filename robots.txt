@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot-Image
+Disallow: /images/
+Allow: /images/sarubala-b.jpg
+
 Sitemap: https://sarubala-portfolio.vercel.app/sitemap.xml
